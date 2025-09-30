@@ -1,0 +1,8 @@
+﻿# Visual Studio dosyaları
+.vs /
+bin /
+obj /
+*.user
+*.suo
+*.cache
+*.log

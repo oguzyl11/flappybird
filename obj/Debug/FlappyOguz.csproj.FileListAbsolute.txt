@@ -1,0 +1,10 @@
+C:\Users\OGUZHAN\OneDrive\Desktop\FlappyOguz\obj\Debug\FlappyOguz.csproj.AssemblyReference.cache
+C:\Users\OGUZHAN\OneDrive\Desktop\FlappyOguz\obj\Debug\FlappyBirdGame.Form1.resources
+C:\Users\OGUZHAN\OneDrive\Desktop\FlappyOguz\obj\Debug\FlappyOguz.Properties.Resources.resources
+C:\Users\OGUZHAN\OneDrive\Desktop\FlappyOguz\obj\Debug\FlappyOguz.csproj.GenerateResource.cache
+C:\Users\OGUZHAN\OneDrive\Desktop\FlappyOguz\obj\Debug\FlappyOguz.csproj.CoreCompileInputs.cache
+C:\Users\OGUZHAN\OneDrive\Desktop\FlappyOguz\bin\Debug\FlappyOguz.exe.config
+C:\Users\OGUZHAN\OneDrive\Desktop\FlappyOguz\bin\Debug\FlappyOguz.exe
+C:\Users\OGUZHAN\OneDrive\Desktop\FlappyOguz\bin\Debug\FlappyOguz.pdb
+C:\Users\OGUZHAN\OneDrive\Desktop\FlappyOguz\obj\Debug\FlappyOguz.exe
+C:\Users\OGUZHAN\OneDrive\Desktop\FlappyOguz\obj\Debug\FlappyOguz.pdb
