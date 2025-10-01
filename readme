@@ -1,3 +1,44 @@
-Oğuzhan Yıldırım
+Flappy Bird (C#)
+
+Basit bir Flappy Bird klonu — tamamı C# (Windows Forms / .NET Framework) ile yazılmıştır.
+
+AÇIKLAMA
+
+Bu proje, klasik Flappy Bird oyununa benzeyen, öğrenme ve öğretme amaçlı hazırlanmış basit bir 2D oyundur. Oyun Windows Forms kullanılarak yapılmıştır ve kolayca özelleştirilebilir; yeni grafikler, sesler veya oynanış mekanikleri eklenebilir.
+
+ÖZELLİKLER
+
+Fare tıklaması veya Space tuşu ile kuşun zıplaması
+
+Dinamik boru (engeller) oluşturma ve hareketi
+
+Skor tutma ve yüksek skor kaydetme
+
+Basit çarpışma algılama
+
+Oyun yeniden başlatma/bitirme ekranı
+
+OYNANIŞ & KONTROLLER
+
+Space tuşu: Kuşun zıplaması.
+
+Fare sol tuşu: (Opsiyonel) Kuşu zıplatır.
+
+Oyun durduğunda R ile yeniden başlatma (varsa).
+
+GEREKSİNİMLER
+
+Windows işletim sistemi
+
+Visual Studio 2015/2017/2019/2022 (tercihen Visual Studio Community veya üstü)
+
+.NET Framework 4.6.1 veya üzeri (proje .NET Framework kullanıyorsa) veya .NET 6/7 ile uyarlanmışsa ilgili SDK
+
+Not: Proje Windows Forms ile yazıldıysa .sln ve *.csproj dosyalarınızı Visual Studio ile açıp çalıştırabilirsiniz.
+
+
+
+HAZIRLAYAN
+OĞUZHAN YILDIRIM
 240541029
-Flappy bırd c# ile yazdım.
+YAZILIM MÜHENDİSLİĞİ 2/A
